@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - 姫乃えこぴ Official</title>
+    <meta name="description" content="姫乃えこぴの詳細プロフィール。17歳アイドル(諸説あり)、アニメ大好きVtuberとして活動中！">
+    <meta name="keywords" content="姫乃えこぴ, プロフィール, Vtuber, アニメ">
+    <meta property="og:title" content="Profile - 姫乃えこぴ Official">
+    <meta property="og:description" content="姫乃えこぴの写真付き詳細プロフィール情報や活動実績など。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://himeno-ecopi.com/profile/">
+    <meta property="og:image" content="https://himeno-ecopi.com/images/えこぴ6.png">
+    <meta property="og:site_name" content="姫乃えこぴ Official Website">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../images/えこぴ7.png">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&family=Zen+Maru+Gothic:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css?v=4">
+    <style>
+        .profile-page {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .profile-layout {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        @media (min-width: 768px) {
+            .profile-layout {
+                flex-direction: row;
+                align-items: flex-start;
+            }
+        }
+
+        .profile-box {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 40px;
+        }
+
+        .profile-box:last-child {
+            margin-bottom: 0;
+        }
+
+        .profile-name-area {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .profile-name-area img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--primary-color, #ff6b81);
+        }
+
+        .profile-title {
+            font-size: 1.8rem;
+            color: var(--primary-color, #ff6b81);
+            margin-bottom: 5px;
+        }
+
+        .profile-subtitle {
+            font-size: 1.1rem;
+            color: #666;
+        }
+
+        .profile-list dt {
+            font-weight: bold;
+            color: var(--primary-color, #ff6b81);
+            width: 100px;
+            flex-shrink: 0;
+        }
+
+        .profile-list dl {
+            display: flex;
+            margin-bottom: 10px;
+            border-bottom: 1px dashed #ddd;
+            padding-bottom: 5px;
+        }
+
+        .profile-list dd {
+            flex: 1;
+            color: #333;
+        }
+
+        .section-subtitle {
+            text-align: left;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: var(--primary-color, #ff6b81);
+            border-bottom: 2px solid var(--accent-color, #feca57);
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+        
+        .history-year {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: var(--primary-color, #ff6b81);
+        }
+
+        .works-category {
+            font-size: 1.1rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+            margin-top: 20px;
+            padding-left: 10px;
+            border-left: 4px solid var(--accent-color, #feca57);
+        }
+
+        .banner-list li {
+            margin-bottom: 15px;
+        }
+        .banner-list img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .banner-list a:hover img {
+            transform: scale(1.05);
+        }
+
+        /* Dark mode compatibility */
+        .html-dark .profile-box {
+            background: rgba(30, 30, 30, 0.9);
+            color: #f5f5f5;
+        }
+        .html-dark .profile-list dd,
+        .html-dark .profile-subtitle {
+            color: #ccc;
+        }
+        .html-dark .profile-list dl {
+            border-bottom-color: #444;
+        }
+    </style>
+</head>
+
+<body class="news-specific">
+
+    <!-- Header / Navigation -->
+    <header>
+        <div class="logo">
+            <a href="../index.html#top">
+                <img src="../images/logo.png" alt="姫乃えこぴ 公式ウェブサイト">
+            </a>
+        </div>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <nav class="nav-menu">
+        <div class="close-menu">×</div>
+        <a href="../index.html">Top</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#schedule">Schedule</a>
+        <a href="../news/">News</a>
+        <a href="../index.html#contact">Contact</a>
+    </nav>
+
+    <div class="page-header" style="padding-top: 100px; text-align: center;">
+        <h1 class="section-title">PROFILE</h1>
+    </div>
+
+    <!-- Profile Detail -->
+    <section class="profile-page">
+        <!-- Main Hero Image (Like Reference) -->
+        <div style="text-align: center; margin-bottom: 40px;">
+            <img src="../images/えこぴ2.png" alt="姫乃えこぴ メインビジュアル" style="max-width: 100%; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+        </div>
+
+        <div class="profile-layout">
+            <!-- Left Box -->
+            <article style="flex: 2;">
+                <!-- About Details -->
+                <div class="profile-box">
+                    <div class="profile-name-area">
+                        <img src="../images/えこぴ7.png" alt="姫乃えこぴ プロフィール画像">
+                        <div>
+                            <h2 class="profile-title">姫乃えこぴ</h2>
+                            <h3 class="profile-subtitle">HimenoEkopi</h3>
+                        </div>
+                    </div>
+
+                    <div class="profile-list" style="margin-bottom: 20px;">
+                        <dl>
+                            <dt>誕生日</dt>
+                            <dd>11月8日</dd>
+                        </dl>
+                        <dl>
+                            <dt>年齢</dt>
+                            <dd>17才（固定）</dd>
+                        </dl>
+                        <dl>
+                            <dt>身長</dt>
+                            <dd>153cm</dd>
+                        </dl>
+                        <dl>
+                            <dt>出身</dt>
+                            <dd>大阪</dd>
+                        </dl>
+                        <dl>
+                            <dt>好きなもの</dt>
+                            <dd>アニメ</dd>
+                        </dl>
+                    </div>
+                </div>
+
+                <!-- 立ち絵 -->
+                <div style="display: flex; flex-wrap: wrap; gap: 15px; margin-bottom: 40px; justify-content: center;">
+                    <img src="../images/立ち絵1.jpg" alt="立ち絵1" style="height: 300px; object-fit: contain; border-radius: 8px;">
+                    <img src="../images/立ち絵2.png" alt="立ち絵2" style="height: 300px; object-fit: contain; border-radius: 8px;">
+                    <img src="../images/立ち絵3.png" alt="立ち絵3" style="height: 300px; object-fit: contain; border-radius: 8px;">
+                    <img src="../images/立ち絵4.jpg" alt="立ち絵4" style="height: 300px; object-fit: contain; border-radius: 8px;">
+                </div>
+
+                <!-- HISTORY -->
+                <h3 class="section-subtitle">HISTORY</h3>
+                <div class="profile-box">
+                    <div class="profile-list">
+                        <dl><dt style="width: 120px;">2019年10月17日</dt><dd>ニコニコ動画にて活動開始</dd></dl>
+                        <dl><dt style="width: 120px;">2020年9月20日</dt><dd>Youtubeにて活動開始</dd></dl>
+                        <dl><dt style="width: 120px;">2021年1月12日</dt><dd>ゲーム実況グループとして活動開始</dd></dl>
+                        <dl><dt style="width: 120px;">2021年7月31日</dt><dd>ゲーム実況グループ脱退</dd></dl>
+                        <dl><dt style="width: 120px;">2021年8月21日</dt><dd>VTuberとしての活動開始</dd></dl>
+                        <dl><dt style="width: 120px;">2022年3月29日</dt><dd>チャンネル登録者数1000人突破</dd></dl>
+                        <dl><dt style="width: 120px;">2023年3月4日</dt><dd>3Dお披露目配信</dd></dl>
+                        <dl><dt style="width: 120px;">2023年3月6日</dt><dd>同時視聴配信を本格的にスタート</dd></dl>
+                        <dl><dt style="width: 120px;">2023年5月20日</dt><dd>チャンネル登録者数3000人突破</dd></dl>
+                        <dl><dt style="width: 120px;">2023年10月7日</dt><dd>チャンネル登録者数5000人突破</dd></dl>
+                        <dl><dt style="width: 120px;">2024年1月17日</dt><dd>チャンネル登録者数10000人突破</dd></dl>
+                        <dl><dt style="width: 120px;">2024年12月1日</dt><dd>チャンネル登録者数20000人突破</dd></dl>
+                        <dl><dt style="width: 120px;">2025年7月6日</dt><dd>【アニメ大好き】CHを開設</dd></dl>
+                    </div>
+                </div>
+
+                <!-- WORKS -->
+                <h3 class="section-subtitle">WORKS</h3>
+                <div class="profile-box">
+                    <ul style="list-style: none; padding-left: 10px; line-height: 2;">
+                        <li>・TBSポッドキャスト「推し活のすすめ!!」(2025年5月23日〜)</li>
+                        <li>・「自動販売機に生まれ変わった俺は迷宮を彷徨う」公式コラボとして本編付きリアクション動画を公開（2期放送終了のため動画は非公開）</li>
+                        <li>・「異世界ゆるり紀行 〜子育てしながら冒険者します〜」公認アニメ映像付き動画を公開</li>
+                        <li>・「邪神ちゃんドロップキック」【公式】邪神ちゃんねる様にて同時視聴配信</li>
+                        <li>・RasenWatchスポンサー</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- Right Box -->
+            <aside style="flex: 1;">
+                <!-- オリジナル楽曲 -->
+                <div class="profile-box" style="padding: 20px;">
+                    <h3 style="font-size: 1.2rem; text-align: center; margin-bottom: 15px; color: var(--primary-color, #ff6b81);">オリジナル楽曲</h3>
+                    <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 8px; margin-bottom: 15px;">
+                        <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" src="https://www.youtube.com/embed/iiSwYAO7Cj8" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 8px;">
+                        <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" src="https://www.youtube.com/embed/n-gJH0z2frE" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                </div>
+
+                <!-- Banners -->
+                <ul class="banner-list" style="list-style: none; padding: 0;">
+                    <li><a href="https://www.youtube.com/@ekopi" target="_blank"><img src="../images/バナーyoutube1.png" alt="YouTube"></a></li>
+                    <li><a href="https://www.youtube.com/@ekopi2" target="_blank"><img src="../images/バナーyoutube2.png" alt="Blog"></a></li>
+                    <li><a href="https://oshisusu.com/" target="_blank"><img src="../images/バナーrazio.png" alt="Radio"></a></li>
+                    <li><a href="https://note.com/ekopi" target="_blank"><img src="../images/バナーnote.png" alt="note"></a></li>
+                    <li><a href="https://ekopippi.booth.pm/" target="_blank"><img src="../images/バナーbooth.png" alt="BOOTH"></a></li>
+                </ul>
+            </aside>
+        </div>
+
+        <div class="btn-container" style="margin-top: 40px; text-align: center;">
+            <a href="../index.html" class="btn">Back to Top</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p class="footer-warning">※このHPは姫乃えこぴ専用です。</p>
+        <p>&copy; 2026 HimenoEkopi Project</p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+
+</html>
