@@ -4,3 +4,8 @@ Thumbs.db
 .env.*
 *.pem
 *.key
+
+# YouTubeのエクスポート(非公開動画の情報を含むため公開しない)
+tools/anime-import/input/*
+!tools/anime-import/input/.gitkeep
+*.class

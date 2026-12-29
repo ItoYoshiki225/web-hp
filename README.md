@@ -45,6 +45,8 @@ project-root/            # プロジェクトのルートディレクトリ
 ├── news/                # お知らせ・ニュース階層
 │   ├── index.html       # お知らせ一覧ページ
 │   └── [記事名].html     # ニュース詳細ページ
+├── anime/               # 同時視聴した作品の検索ページ
+├── tools/anime-import/  # 作品データの生成ツール(Java)
 └── profile/             # プロフィール階層
     └── index.html       # プロフィール詳細ページ
 ```

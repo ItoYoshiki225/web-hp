@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>作品をさがす - 姫乃えこぴ Official</title>
+    <meta name="description" content="姫乃えこぴが同時視聴したアニメ・映画を、作品名から検索できます。">
+    <meta property="og:title" content="作品をさがす - 姫乃えこぴ Official">
+    <meta property="og:description" content="姫乃えこぴが同時視聴したアニメ・映画を、作品名から検索できます。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://himenoekopi.com/anime/">
+    <meta property="og:image" content="https://himenoekopi.com/images/えこぴ2.png">
+    <meta property="og:site_name" content="姫乃えこぴ Official Website">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../images/えこぴ7.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&family=Zen+Maru+Gothic:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css?v=4">
+    <link rel="stylesheet" href="anime.css?v=2">
+</head>
+
+<body class="news-specific anime-page">
+
+    <header>
+        <div class="logo">
+            <a href="../index.html#top">
+                <img src="../images/logo.png" alt="姫乃えこぴ 公式ウェブサイト">
+            </a>
+        </div>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <nav class="nav-menu">
+        <div class="close-menu">×</div>
+        <a href="../index.html">Top</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#schedule">Schedule</a>
+        <a href="../anime/">Anime</a>
+        <a href="../news/">News</a>
+        <a href="../index.html#contact">Contact</a>
+    </nav>
+
+    <main class="anime-main">
+        <h1 class="section-title">作品をさがす</h1>
+
+        <form class="search-panel" id="searchForm" role="search">
+            <label for="q">作品名</label>
+            <div class="search-row">
+                <input type="search" id="q" name="q" placeholder="例：フリーレン" autocomplete="off">
+                <button type="submit" class="solid-btn">検索</button>
+            </div>
+            <div class="filters">
+                <div class="chips" id="typeChips" role="group" aria-label="種別"></div>
+                <div class="chips" id="accessChips" role="group" aria-label="公開範囲"></div>
+                <label class="sort">並び順
+                    <select id="sort">
+                        <option value="new">新しい順</option>
+                        <option value="kana">五十音順</option>
+                        <option value="count">配信が多い順</option>
+                    </select>
+                </label>
+            </div>
+            <div class="result-line">
+                <p id="count" role="status">読み込み中…</p>
+                <button type="button" class="text-btn" id="clear">条件をクリア</button>
+            </div>
+        </form>
+
+        <ul class="work-grid" id="list" hidden></ul>
+        <p class="empty" id="empty" hidden></p>
+        <div class="btn-container">
+            <button type="button" class="solid-btn" id="more" hidden>もっと見る</button>
+        </div>
+
+        <div class="gacha">
+            <div>
+                <h2>なに観るか迷ったら</h2>
+                <p>3作品をおまかせでえらびます。検索したあとは、その結果からえらびます。</p>
+            </div>
+            <button type="button" class="solid-btn" id="gacha">おまかせで選ぶ</button>
+        </div>
+        <div id="picks" class="picks" hidden>
+            <h2 tabindex="-1">この作品はどう？</h2>
+            <ul class="work-grid" id="pickList"></ul>
+        </div>
+        <noscript><p class="empty">作品の検索にはJavaScriptが必要です。</p></noscript>
+    </main>
+
+    <dialog id="detail" aria-labelledby="detailTitle">
+        <div class="detail-head">
+            <h2 id="detailTitle"></h2>
+            <button type="button" class="detail-close" id="detailClose" aria-label="閉じる">×</button>
+        </div>
+        <ul class="stream-list" id="streams"></ul>
+    </dialog>
+
+    <footer>
+        <p class="footer-warning">※このHPは姫乃えこぴ専用です。</p>
+        <p>&copy; 2026 HimenoEkopi Project</p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+    <script src="anime.js?v=2"></script>
+</body>
+
+</html>
