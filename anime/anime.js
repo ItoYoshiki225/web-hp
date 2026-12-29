@@ -1,7 +1,7 @@
 (() => {
     const PAGE_SIZE = 24;
     const $ = id => document.getElementById(id);
-    const state = { q: '', type: '', access: '', sort: 'new', work: '' };
+    const state = { q: '', type: '', access: '', sort: 'new', work: '', all: '' };
     let works = [];
     let shown = PAGE_SIZE;
     let defaultSort = 'new';
@@ -34,6 +34,9 @@
         kana: byKana,
         count: (a, b) => b.streams.length - a.streams.length || byKana(a, b)
     };
+
+    // 検索・絞り込みをするまでは一覧を出さない（all は作品名を入れずに検索した状態）
+    const searched = () => Boolean(state.q || state.type || state.access || state.all);
 
     function results() {
         const words = state.q.split(/\s+/).map(normalize).filter(Boolean);
@@ -80,9 +83,12 @@
 
     function render() {
         const found = results();
-        $('list').replaceChildren(...found.slice(0, shown).map(card));
-        $('count').textContent = `${found.length}作品`;
-        $('more').hidden = found.length <= shown;
+        const open = searched();
+        $('list').hidden = !open || found.length === 0;
+        $('list').replaceChildren(...(open ? found.slice(0, shown).map(card) : []));
+        $('count').textContent = open ? `${found.length}作品見つかりました` : `${works.length}作品から検索できます`;
+        $('clear').hidden = !open;
+        $('more').hidden = !open || found.length <= shown;
         $('gacha').disabled = found.length === 0;
         $('empty').hidden = found.length > 0;
         $('empty').textContent = '見つかりませんでした。作品名を短くするか、条件をクリアしてみてください。';
@@ -126,12 +132,17 @@
     $('detail').addEventListener('click', e => { if (e.target === $('detail')) $('detail').close(); });
     $('detail').addEventListener('close', () => { state.work = ''; saveUrl(); });
 
-    $('searchForm').addEventListener('submit', e => { e.preventDefault(); $('q').blur(); });
-    $('q').addEventListener('input', () => { state.q = $('q').value.trim(); update(); });
+    $('searchForm').addEventListener('submit', e => {
+        e.preventDefault();
+        state.q = $('q').value.trim();
+        state.all = state.q ? '' : '1';
+        $('q').blur();
+        update();
+    });
     $('sort').addEventListener('change', () => { state.sort = $('sort').value; update(); });
     $('more').addEventListener('click', () => { shown += PAGE_SIZE; render(); });
     $('clear').addEventListener('click', () => {
-        Object.assign(state, { q: '', type: '', access: '', sort: defaultSort });
+        Object.assign(state, { q: '', type: '', access: '', sort: defaultSort, all: '' });
         $('q').value = '';
         $('sort').value = defaultSort;
         update();

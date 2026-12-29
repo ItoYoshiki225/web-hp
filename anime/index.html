@@ -20,7 +20,7 @@
         href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&family=Zen+Maru+Gothic:wght@400;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="../css/style.css?v=4">
-    <link rel="stylesheet" href="anime.css?v=1">
+    <link rel="stylesheet" href="anime.css?v=2">
 </head>
 
 <body class="news-specific anime-page">
@@ -74,22 +74,22 @@
             </div>
         </form>
 
+        <ul class="work-grid" id="list" hidden></ul>
+        <p class="empty" id="empty" hidden></p>
+        <div class="btn-container">
+            <button type="button" class="solid-btn" id="more" hidden>もっと見る</button>
+        </div>
+
         <div class="gacha">
             <div>
                 <h2>なに観るか迷ったら</h2>
-                <p>いまの検索結果から3作品をえらびます。</p>
+                <p>3作品をおまかせでえらびます。検索したあとは、その結果からえらびます。</p>
             </div>
             <button type="button" class="solid-btn" id="gacha">おまかせで選ぶ</button>
         </div>
         <div id="picks" class="picks" hidden>
             <h2 tabindex="-1">この作品はどう？</h2>
             <ul class="work-grid" id="pickList"></ul>
-        </div>
-
-        <ul class="work-grid" id="list"></ul>
-        <p class="empty" id="empty" hidden></p>
-        <div class="btn-container">
-            <button type="button" class="solid-btn" id="more" hidden>もっと見る</button>
         </div>
         <noscript><p class="empty">作品の検索にはJavaScriptが必要です。</p></noscript>
     </main>
@@ -108,7 +108,7 @@
     </footer>
 
     <script src="../js/script.js"></script>
-    <script src="anime.js?v=1"></script>
+    <script src="anime.js?v=2"></script>
 </body>
 
 </html>

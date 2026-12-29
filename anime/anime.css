@@ -81,7 +81,6 @@
     border-radius: 20px;
 }
 .gacha h2, .picks h2, #detail h2 { font-size: 1.2rem; color: var(--deep-pink); text-shadow: none; }
-.picks { margin-bottom: 36px; padding-bottom: 32px; border-bottom: 2px dashed var(--line); }
 .picks h2 { margin-bottom: 12px; outline: none; }
 
 .work-grid {
@@ -90,6 +89,7 @@
     grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
     gap: 18px;
 }
+#list { margin-top: 24px; }
 .work-card {
     display: flex;
     flex-direction: column;
